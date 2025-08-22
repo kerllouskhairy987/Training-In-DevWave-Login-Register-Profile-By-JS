@@ -1,0 +1,21 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary: #018CFC;
+    --color-background: #E5E5E5;
+
+}
+
+@layer base {
+    .container {
+        @apply max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+    }
+
+    .btn {
+        @apply bg-primary text-background rounded-md;
+    }
+
+    input.error {
+        @apply !border-red-800;
+    }
+}
